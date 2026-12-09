@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#8cc9c2" />
+  <title>Isle of Whispers</title>
+</head>
+<body>
+  <div id="game"></div>
+  <div id="hud">
+    <div class="brand">ISLE OF WHISPERS <small>THE WIND REMEMBERS</small></div>
+    <div class="status">
+      <div>✦ Wind Feathers: <span id="feathers">0</span></div>
+      <div class="stamina"><span id="staminaFill"></span></div>
+      <div id="weather">Clear skies</div>
+    </div>
+    <div id="hint">Explore the meadow. Listen for the wind.</div>
+    <button id="mapButton" aria-label="Open map">MAP</button>
+    <div id="mapPanel" class="hidden">
+      <div class="mapHeader">YOUR MAP <button id="closeMap">×</button></div>
+      <canvas id="mapCanvas" width="360" height="300"></canvas>
+      <p>Uncover the islands by exploring them.</p>
+    </div>
+    <div id="touchControls">
+      <div class="pad">
+        <button data-move="forward">▲</button>
+        <div><button data-move="left">◀</button><button data-move="back">▼</button><button data-move="right">▶</button></div>
+      </div>
+      <div class="actions">
+        <button data-action="jump">JUMP</button>
+        <button data-action="glide">GLIDE</button>
+        <button data-action="interact">ACT</button>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
