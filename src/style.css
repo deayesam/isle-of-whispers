@@ -1,0 +1,28 @@
+* { box-sizing: border-box; }
+html, body, #game { width:100%; height:100%; margin:0; overflow:hidden; }
+body { font-family: ui-rounded, system-ui, sans-serif; background:#9bd5d0; color:#fff; }
+canvas.webgl { display:block; width:100%; height:100%; touch-action:none; }
+#hud { position:fixed; inset:0; pointer-events:none; }
+.brand { position:absolute; top:18px; left:18px; font-weight:900; letter-spacing:2px; text-shadow:0 2px 8px #315b58; }
+.brand small { display:block; font-size:9px; letter-spacing:3px; opacity:.8; }
+.status { position:absolute; top:18px; right:18px; padding:10px 13px; border-radius:14px; background:#244d4caa; font-size:12px; min-width:145px; }
+.stamina { height:6px; margin:7px 0; border-radius:9px; background:#ffffff55; overflow:hidden; }
+#staminaFill { display:block; height:100%; width:100%; background:#f6df83; transition:width .1s; }
+#weather { opacity:.85; }
+#hint { position:absolute; top:88px; left:50%; transform:translateX(-50%); padding:9px 14px; border-radius:20px; background:#244d4c99; font-size:12px; text-align:center; white-space:nowrap; }
+button { border:0; color:#244d4c; background:#fff1c4; border-radius:14px; padding:11px 14px; font-weight:900; box-shadow:0 3px 0 #b99b5e; pointer-events:auto; }
+#mapButton { position:absolute; right:18px; top:110px; }
+#mapPanel { pointer-events:auto; position:absolute; top:155px; right:18px; width:min(390px, calc(100vw - 36px)); padding:14px; background:#244d4cf2; border:1px solid #ffffff55; border-radius:18px; text-align:center; }
+#mapPanel canvas { width:100%; height:auto; border-radius:10px; background:#9bd5d0; }
+.mapHeader { display:flex; justify-content:space-between; align-items:center; font-weight:900; letter-spacing:2px; }
+.mapHeader button { padding:4px 10px; }
+#mapPanel p { font-size:11px; opacity:.8; }
+.hidden { display:none; }
+#touchControls { position:absolute; bottom:18px; left:18px; right:18px; display:flex; justify-content:space-between; align-items:end; }
+.pad { display:flex; flex-direction:column; align-items:center; gap:5px; }
+.pad div { display:flex; gap:5px; }
+.pad button { width:43px; height:43px; padding:0; background:#fff1c4dd; }
+.actions { display:flex; gap:8px; align-items:end; }
+.actions button { font-size:10px; padding:13px 10px; }
+@media (hover:hover) and (pointer:fine) { #touchControls { opacity:.55; } }
+@media (max-width:600px) { .brand {font-size:12px;} .status {font-size:10px; min-width:120px;} #hint {top:75px; font-size:10px; max-width:80vw; white-space:normal;} }
